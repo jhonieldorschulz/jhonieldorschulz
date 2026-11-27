@@ -1,129 +1,90 @@
-<!-- HEADER COM BANNER SIMULADO -->
-
 <p align="center">
-  <a href="https://github.com/jhonieldorschulz"><img src="https://img.shields.io/github/followers/jhonieldorschulz?label=GitHub%20Followers&style=social" alt="GitHub Followers"></a>
-</p><!-- HEADER COM GRADIENTE AZUL PROFUNDO -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=color=0F2027,203A43,2C53644&height=200&section=header&text=Jhoni%20Eldor%20Schulz&fontColor=ffffff&fontSize=40&animation=fadeIn" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Jhoni%20Eldor%20Schulz&fontColor=ffffff&fontSize=40&animation=fadeIn" alt="Jhoni Eldor Schulz" />
 </p>
 
 <p align="center">
-  🚀 Solution Architect • AI Engineer • SaaS Specialist • Professor Universitário  
+  <b>Full Stack Developer · Software Architect · AI Engineering</b><br>
+  Java · Kotlin · Spring Boot · Ktor · Angular · Flutter
 </p>
 
 <p align="center">
-  <a href="https://github.com/jhonieldorschulz"><img src="https://img.shields.io/github/followers/jhonieldorschulz?label=GitHub%20Followers&style=social"></a>
-  <a href="https://visitor-badge.laobi.icu/badge?page_id=jhonieldorschulz"><img src="https://visitor-badge.laobi.icu/badge?page_id=jhonieldorschulz" alt="Visitors"></a>
+  <img src="https://img.shields.io/badge/Marechal%20C%C3%A2ndido%20Rondon-PR%2C%20Brazil-0D9488?style=flat-square" alt="Location">
+  <a href="http://lattes.cnpq.br/0218976166848480"><img src="https://img.shields.io/badge/Lattes-CV-203A43?style=flat-square" alt="Lattes CV"></a>
+  <a href="https://github.com/jhonieldorschulz"><img src="https://img.shields.io/github/followers/jhonieldorschulz?label=Followers&style=social" alt="GitHub followers"></a>
 </p>
 
 ---
 
-## 🌟 Sobre Mim
+## 🌟 About me
 
-Arquiteto de software e IA, com sólida atuação em desenvolvimento SaaS, microserviços, engenharia de dados e ensino universitário de engenharia de software, ciência de dados e inteligência artificial.
+Full stack developer working mainly with **Java and Kotlin**, using **Spring Boot and Ktor** on the back end and **Angular** on the front end. I also build mobile apps with **Flutter**.
 
----
-
-## 🚀 Projetos em Destaque
-
-| Projeto | Descrição | Stack |
-| ------- | --------- | ----- |
-| [bfsLoadFlowSolver](https://github.com/jhonieldorschulz/bfsLoadFlowSolver) | Algoritmo de fluxo de potência baseado em BFS. | Java |
-| [kBFSLoadFlow](https://github.com/jhonieldorschulz/kBFSLoadFlow) | Microservice BFS em Kotlin + Spring Boot. | Kotlin, Spring |
-| [code-base-python](https://github.com/jhonieldorschulz/code-base-python) | Algoritmos clássicos em Python. | Python |
-| [Microsserviços Python](#) | Microsserviços de integração com FastAPI, ETL, Postgres, Streamlit dashboard. | Python, FastAPI, Streamlit |
-| [BioProspecta Website](#) | Desenvolvimento web comercial do projeto BioProspecta. | Angular, Spring, SaaS |
-| [BlueBox Connect SaaS](#) | App mobile IA embarcada para classificação de ovos. | Flutter/Kotlin Multiplatform, AI |
-| [MapSmartGrid SaaS](#) | Plataforma SaaS de simulação de Smart Grids e otimização de energia. | AI, GIS, SaaS |
-| [MonoRepo Fullstack SaaS](#) | Projeto educacional fullstack: Angular + React + Spring + OpenFeign + Docker. | Fullstack SaaS |
+- 🏢 Founder and software architect at **Huppers Soluções Inteligentes** (since 2019)
+- 🤖 Daily AI-assisted development with **Claude Code** and **MCP servers**
+- 🎓 M.Sc. in Dynamic and Energy Systems Engineering (UNIOESTE) · AI Engineering specialization in progress (UniPDS / Anhanguera)
+- 📄 9 software registrations at INPI, Brazil's patent office, most of them in computer vision and AI
 
 ---
 
-## 🛠️ Stack Tecnológica
+## 🛠️ Tech stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,kotlin,spring,python,docker,kubernetes,postgres,angular,react,git,github,fastapi,flutter,graphql" />
+  <img src="https://skillicons.dev/icons?i=java,kotlin,spring,angular,ts,flutter,postgres,git,github" alt="Tech stack" /><br><br>
+  <img src="https://img.shields.io/badge/Ktor-087CFA?style=flat-square&logo=ktor&logoColor=white" alt="Ktor">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/MCP-servers-203A43?style=flat-square" alt="MCP servers">
 </div>
 
+| Area | Technologies |
+| --- | --- |
+| Back end | Java, Kotlin, Spring Boot, Ktor |
+| Front end | Angular, TypeScript |
+| Mobile | Flutter (BLoC/Cubit, GoRouter, Drift/SQLite) |
+| Data | PostgreSQL |
+| AI | Claude Code, MCP servers, neural networks, image classification, OCR |
+| Architecture | Clean Architecture, DDD, SOLID, ERP integrations |
+
 ---
 
-## 🎯 Ensino & Mentoria
+## 🚀 Recent work
 
-- Professor Universitário: Engenharia de Software, Ciência de Dados e IA
-- Mentor de projetos SaaS e Smart Grids
-- Desenvolvedor de conteúdos didáticos e arquiteturas aplicadas em projetos reais
+Most of my recent work is in private repositories, so it isn't public here.
+
+- **App AOM**: offline-first CMMS app for field maintenance technicians, built with Flutter and Clean Architecture. I'm the technical lead.
+- **BJJ Journey**: multi-tenant SaaS for Jiu-Jitsu academies, built with Flutter, Kotlin, Spring Boot and PostgreSQL.
+- **ERP integration middlewares**: Kotlin/Spring Boot services connecting a maintenance management system (CMMS) to the Sênior and TOTVS ERPs.
 
 ---
 
-## 📊 GitHub Stats
+## 📂 Public projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [kBFSLoadFlow](https://github.com/jhonieldorschulz/kBFSLoadFlow) | Power-flow service using the Backward/Forward Sweep method | Kotlin, Spring Boot |
+| [bfsLoadFlowSolver](https://github.com/jhonieldorschulz/bfsLoadFlowSolver) | Power-flow library for distribution networks, from my master's research | Java |
+| [code-base-python](https://github.com/jhonieldorschulz/code-base-python) | Classic computer science problems solved in Python | Python |
+
+---
+
+## 🎯 Teaching
+
+- Git/GitHub best practices for technical high school students (Instituto Sismetro / CEI, 2026)
+- University professor at Faculdade Donaduzzi / Biopark (2024–2026): applied algorithms, 2D/3D modeling, Python for data science, software engineering and object orientation with Java
+
+---
+
+## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jhonieldorschulz&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p al
-
-
----
-
-## 🌟 Sobre Mim
-
-Desenvolvedor full stack apaixonado por arquiteturas modernas de software, inteligência artificial aplicada, ciência de dados e ensino.
-
-> "Construir software é uma arte onde lógica e criatividade colidem."
-
-- 🔭 Backend: **Java (Spring Boot), Kotlin (Ktor, Compose Multiplatform), Python (FastAPI)**
-- 🎯 Frontend: **Angular, React, JavaFX, Thymeleaf**
-- 🧠 AI & Data Science: **Machine Learning, MLOps, Model Context Protocol**
-- ⚙️ Cloud & DevOps: **Docker, Kubernetes, PostgreSQL, Flyway, OpenFeign, Microservices**
-- 🎓 Professor de Engenharia de Software, IA e Data Science
-
----
-
-## 🚀 Projetos em Destaque
-
-| Projeto | Descrição | Linguagem |
-| ------- | --------- | --------- |
-| [bfsLoadFlowSolver](https://github.com/jhonieldorschulz/bfsLoadFlowSolver) | Algoritmo de fluxo de potência BFS em Java. | ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat&logo=java&logoColor=white) |
-| [kBFSLoadFlow](https://github.com/jhonieldorschulz/kBFSLoadFlow) | Serviço microservice para BFS em Kotlin/Spring Boot. | ![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=flat&logo=kotlin&logoColor=white) |
-| [code-base-python](https://github.com/jhonieldorschulz/code-base-python) | Clássicos de algoritmos computacionais em Python. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
-
----
-
-## 🛠️ Stack Tecnológica
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,kotlin,spring,python,docker,kubernetes,postgres,angular,react,git,github,fastapi" />
-</div>
-
----
-
-## 🎯 Ensino & Mentoria
-
-- Professor Universitário: Engenharia de Software, Data Science, IA.
-- Desenvolvimento de materiais didáticos práticos e aplicados.
-- Mentor de projetos de IA aplicada para **Smart Grids**, **SaaS Platforms**, **Indústria 4.0**.
-
----
-
-## 🌐 Contato & Redes
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/seu_linkedin_aqui"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:jhonieldorschulz@dominio.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://huppers.com.br"><img src="https://img.shields.io/badge/Huppers-0D9488?style=for-the-badge&logo=data:image/svg+xml;base64,&logoColor=white" alt="Huppers"></a>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=jhonieldorschulz&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 </p>
 
 ---
 
-## 🧠 Curiosidades
+## 🧠 Fun facts
 
-- 🔬 Trabalhando no desenvolvimento de soluções SaaS inteligentes com **DDD + Hexagonal + Microservices**.
-- ⚡ Pesquisador entusiasta em **Inteligência Artificial aplicada e Computação Quântica**.
-- 🥋 Mentalidade de guerra, disciplina de mestre. Sempre evoluindo.
-
----
+- 🥋 Jiu-Jitsu practitioner at Gracie Barra: discipline on and off the mat.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D9488&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0D9488&height=120&section=footer" alt="" />
 </p>
